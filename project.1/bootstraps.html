@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Projects | Kasukurthi Gokul Arnav</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-color: #fcfcfc;
+            --js-yellow: #f7df1e;
+            --js-dark: #323330;
+            --text-main: #1e293b;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 60px 10%;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: var(--js-dark);
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 35px 25px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            border-bottom: 5px solid var(--js-yellow);
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+        }
+
+        .card i {
+            font-size: 2.5rem;
+            color: var(--js-dark);
+            background: var(--js-yellow);
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .btn-view {
+            display: inline-block;
+            padding: 10px 20px;
+            background: var(--js-dark);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="main.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+
+    <div class="header">
+        <h1>BOOTSTRAPS Library</h1>
+        <p>Interactive applications, DOM manipulation, and algorithm implementations.</p>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <i class="fab fa-js"></i>
+            <h3>Counter</h3>
+            <p style="color: #64748b; margin-bottom: 20px;">Real-time API integration with async/await.</p>
+            <a href="saareprojects/practice/java.html" target="_blank" class="btn-view">Run Script</a>
+        </div>
+    </div>
+
+</body>
+
+</html>
